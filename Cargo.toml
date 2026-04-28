@@ -1,0 +1,6 @@
+[package]
+name = "call_estimator"
+version = "1.0.0"
+edition = "2021"
+
+# No external dependencies — pure standard library
